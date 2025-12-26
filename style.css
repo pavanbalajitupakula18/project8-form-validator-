@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("https://cdn.pixabay.com/photo/2013/07/18/20/26/sea-164989_1280.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.maincontainer {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid black;
+  border-radius: 8px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.2rem;
+}
+
+.subcontainer {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #000000;
+  font-weight: bold;
+}
+
+input {
+  border: 2px solid #f0f0f0;
+  border-radius: 4px;
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+small {
+  visibility: hidden;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+  font-size: 12px;
+}
+
+button {
+  cursor: pointer;
+  background: #000000;
+  border: none;
+  color: white;
+  display: block;
+  font-size: 1rem;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 4px;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+.subcontainer.error input {
+  border-color: #ed4a4a;
+}
+
+.subcontainer.error small {
+  visibility: visible;
+  color: #ed4a4a;
+}
+.subcontainer.success input {
+  border-color: #2ecc71;
+}
